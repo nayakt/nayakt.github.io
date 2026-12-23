@@ -22,6 +22,3 @@ To preview first, open `index.html` in a browser.
 | CV | `docs/Tapas_CV.pdf` |
 | Styling | `css/custom.css` |
 
-## Credits
-
-Layout modelled on https://mayank4490.github.io/, including its `css/main.css`. Icons: Font Awesome 4.6.3 (font under SIL OFL 1.1).
